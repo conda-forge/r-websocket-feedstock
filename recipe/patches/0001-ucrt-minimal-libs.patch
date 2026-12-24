@@ -1,18 +1,19 @@
-From fb7c4c5747de14c056c2fd47511a906dfbc078b6 Mon Sep 17 00:00:00 2001
+From f0680bf667109c7a10cb60f6d292e4a75a93c100 Mon Sep 17 00:00:00 2001
 From: Daniel Nachun <daniel.nachun@gmail.com>
 Date: Wed, 23 Dec 2026 20:50:11 -0600
 Subject: [PATCH] ucrt minimal libs
 
+ucrt-minimal-libs
 ---
- src/Makevars.ucrt | 8 +-------
- 1 file changed, 1 insertion(+), 7 deletions(-)
+ src/Makevars.ucrt | 7 +------
+ 1 file changed, 1 insertion(+), 6 deletions(-)
 
 diff --git a/src/Makevars.ucrt b/src/Makevars.ucrt
-index baba3ce..532e8da 100644
+index baba3ce..ef04a01 100644
 --- a/src/Makevars.ucrt
 +++ b/src/Makevars.ucrt
-@@ -1,7 +1 @@
--PKG_CPPFLAGS = -I./lib -D_WEBSOCKETPP_CPP11_THREAD_
+@@ -1,7 +1,2 @@
+ PKG_CPPFLAGS = -I./lib -D_WEBSOCKETPP_CPP11_THREAD_
 -PKG_LIBS = $(shell pkg-config --libs openssl)
 -ifeq ($(PKG_LIBS),)
 -  PKG_LIBS = -lssl -lcrypto -lz -lws2_32 -lgdi32 -lcrypt32
