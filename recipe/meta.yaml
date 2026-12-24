@@ -52,7 +52,7 @@ requirements:
     - r-r6
     - r-cpp11
     - r-later >=1.2.0
-    - openssl >=1.0.2
+    - openssl >=1.0.2,<4
     - zlib
   run:
     - r-base
@@ -60,7 +60,7 @@ requirements:
     - r-r6
     - r-cpp11
     - r-later >=1.2.0
-    - openssl >=1.0.2
+    - openssl >=1.0.2,<4
 
 test:
   commands:
