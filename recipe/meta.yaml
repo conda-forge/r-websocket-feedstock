@@ -3,7 +3,7 @@
 
 package:
   name: r-websocket
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -11,10 +11,10 @@ source:
     - {{ cran_mirror }}/src/contrib/Archive/websocket/websocket_{{ version }}.tar.gz
   sha256: 9fcd00271e461ec9deda4aef83155f9f8c9125490123fc11121df48e11f4142e
   patches:
-    - patches/0001-add-pthread-win.patch
+    - patches/0001-ucrt-minimal-libs.patch
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
@@ -42,7 +42,7 @@ requirements:
     - {{ posix }}autoconf
     - {{ posix }}automake          # [not win]
     - {{ posix }}automake-wrapper  # [win]
-    - pkg-config
+    - pkgconf
     - {{ posix }}make
     - {{ posix }}coreutils         # [win]
     - {{ posix }}zip               # [win]
@@ -52,7 +52,7 @@ requirements:
     - r-r6
     - r-cpp11
     - r-later >=1.2.0
-    - openssl >=1.0.2
+    - openssl >=1.0.2,<4
     - zlib
   run:
     - r-base
@@ -60,7 +60,7 @@ requirements:
     - r-r6
     - r-cpp11
     - r-later >=1.2.0
-    - openssl >=1.0.2
+    - openssl >=1.0.2,<4
 
 test:
   commands:
